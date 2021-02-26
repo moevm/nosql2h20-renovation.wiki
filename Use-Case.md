@@ -1,5 +1,5 @@
 # Макет
-
+![](https://github.com/moevm/nosql2h20-renovation/blob/nosql_/images/image3.png?raw=true)
 
 # Сценарии использования
 
